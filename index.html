@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Консалтинг — Личный сайт специалиста</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">Expert<span>Consult</span></div>
+      <nav class="nav">
+        <a href="#about">О специалисте</a>
+        <a href="#services">Услуги</a>
+        <a href="#cases">Результаты</a>
+        <a href="#contact" class="nav__cta">Заявка</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1>Помогаю навести порядок в маркетинге и продажах</h1>
+        <p class="hero__subtitle">
+          Разбираю текущую ситуацию, показываю слабые места в воронке и
+          предлагаю реальные шаги по росту заявок.
+        </p>
+        <a href="#contact" class="btn btn--primary">Записаться на консультацию</a>
+      </div>
+      <div class="hero__card">
+        <p class="hero__tag">Консалтинг для малого бизнеса</p>
+        <ul class="hero__list">
+          <li>Опыт в разных нишах: услуги, офлайн, онлайн‑проекты.</li>
+          <li>Работаем по цифрам, а не по ощущениям.</li>
+          <li>Формат: разовая сессия или сопровождение.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section section--grey">
+    <div class="container">
+      <h2 class="section__title">О специалисте</h2>
+      <div class="grid grid--2">
+        <p>
+          Помогаю владельцам бизнеса трезво посмотреть на маркетинг и точки роста.
+          Разбираем сайт, рекламу, воронку, составляем понятный план действий.
+        </p>
+        <p>
+          Никаких универсальных «таблеток» — работаем с конкретной ситуацией,
+          бюджетом и целями компании.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section__title">Что можно сделать</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Стартовая консультация</h3>
+          <p>1–1,5 часа, разбор текущей ситуации и приоритизация задач.</p>
+          <p class="card__price">от 4 000 ₽</p>
+        </article>
+        <article class="card">
+          <h3>Разбор сайта и воронки</h3>
+          <p>Смотрим путь клиента от первого контакта до заявки.</p>
+          <p class="card__price">от 7 000 ₽</p>
+        </article>
+        <article class="card">
+          <h3>Сопровождение</h3>
+          <p>Ежемесячные созвоны, контроль показателей, корректировки.</p>
+          <p class="card__price">от 12 000 ₽ / мес.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="section section--grey">
+    <div class="container">
+      <h2 class="section__title">Кратко о результатах</h2>
+      <div class="cases">
+        <article class="case">
+          <h3>Сервисная компания</h3>
+          <ul>
+            <li>Пересобрали структуру сайта и заявки.</li>
+            <li>Снизили стоимость обращения почти вдвое.</li>
+          </ul>
+        </article>
+        <article class="case">
+          <h3>Небольшой онлайн‑проект</h3>
+          <ul>
+            <li>Убрали лишние шаги из воронки.</li>
+            <li>Конверсия в заявку выросла более чем в 2 раза.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--accent">
+    <div class="container contact">
+      <div>
+        <h2 class="sectiontitle sectiontitle--light">Оставить заявку</h2>
+        <p>
+          Заполните форму — коротко опишите нишу и запрос.
+          Ответ придёт в мессенджер с предложением формата и времени созвона.
+          </p>
+      </div>
+      <form class="form">
+        <div class="form__field">
+          <label for="name">Имя</label>
+          <input id="name" type="text" placeholder="Как к вам обращаться" required />
+        </div>
+        <div class="form__field">
+          <label for="niche">Ниша</label>
+          <input id="niche" type="text" placeholder="Чем занимаетесь" required />
+        </div>
+        <div class="form__field">
+          <label for="contact-field">Контакт</label>
+          <input id="contact-field" type="text" placeholder="@telegram или телефон" required />
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          Отправить
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© Expert Consult</span>
+      <span>Информация дана в ознакомительных целях</span>
+    </div>
+  </footer>
+</body>
+</html>
